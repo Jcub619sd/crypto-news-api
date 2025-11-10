@@ -1,0 +1,579 @@
+{
+  "bitcoin": [
+    {
+      "headline": "Robert Kiyosaki says he’s buying, targets $250K Bitcoin and $27K gold",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Can Bitcoin bulls avoid the cycle’s fourth ‘death cross’ at $102K?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Trump announces $2,000 tariff 'dividend,' here is how it will affect crypto",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "BTC and crypto sell-off reminiscent of post-2000 dot-com crash: Analyst",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ledger eyes NY listing as revenue hits triple-digit millions amid surge in hacks: FT",
+      "sentiment": "neutral"
+    }
+  ],
+  "ethereum": [
+    {
+      "headline": "Robert Kiyosaki says he’s buying, targets $250K Bitcoin and $27K gold",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethereum network gas fees drop to just 0.067 Gwei amid slowdown",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Here’s what happened in crypto today",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethereum faces tough path to $3.9K as sentiment and demand fizzle",
+      "sentiment": "negative"
+    },
+    {
+      "headline": "Cathie Wood’s ARK Invest adds BitMine shares as it offloads $30M in Tesla stock",
+      "sentiment": "neutral"
+    }
+  ],
+  "tether": [
+    {
+      "headline": "Pave Bank raises $39M led by Accel, Tether to expand programmable banking",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Tether’s stablecoin touches 6.25% of the world’s population, says CEO",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Tether seeks Juventus footprint with nomination of executive to club’s board",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Tether’s stablecoin business set for another record year of profitability",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "BlackRock takes a piece of booming stablecoin market with redesigned fund",
+      "sentiment": "neutral"
+    }
+  ],
+  "bnb": [
+    {
+      "headline": "Price predictions 11/5: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "How token burns affect price, and when they don’t",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/7: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, ZEC",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "CZ’s Giggle Academy distances itself from GIGGLE as token plunges",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "AI agents turn BNB Chain into early entries and clean exits at machine speed",
+      "sentiment": "positive"
+    }
+  ],
+  "solana": [
+    {
+      "headline": "Price predictions 11/5: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Solana ETFs show strength, but SOL price lost its yearly uptrend: Is $120 next?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/7: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, ZEC",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitcoin and Ether ETFs bleed as Solana quietly pulls in ‘curious capital’",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "‘Ethereum is scaling’ — ETH maxis cheer as TPS hits record 24K with Lighter",
+      "sentiment": "neutral"
+    }
+  ],
+  "xrp": [
+    {
+      "headline": "Ripple rejects IPO plans despite SEC case victory: Here’s why",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "What happens if ETH stops being deflationary and XRP becomes the global liquidity benchmark?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/7: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, ZEC",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "XRP price slips despite Ripple’s bullish Swell announcements: Is $2 next?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Evernorth’s unrealized XRP losses expose mounting pressure on DATs: CryptoQuant",
+      "sentiment": "neutral"
+    }
+  ],
+  "usd-coin": [
+    {
+      "headline": "Ex-White House crypto director Bo Hines takes Tether advisory role",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Number of salaries paid in crypto tripled in 2024: Report",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Coinbase to levy 0.1% fee for USDC to US dollar swaps over $5M",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Kazakhstan pilots USD-pegged stablecoin payments for regulatory fees",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Stablecoins vs. credit cards: The coming $100B US payments battle",
+      "sentiment": "neutral"
+    }
+  ],
+  "dogecoin": [
+    {
+      "headline": "Price predictions 11/5: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/29: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/7: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, ZEC",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/3: SPX, DXY, BTC, ETH, XRP, BNB, SOL, DOGE, ADA, HYPE",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/31: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    }
+  ],
+  "cardano": [
+    {
+      "headline": "Price predictions 11/5: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/29: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/7: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, ZEC",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/3: SPX, DXY, BTC, ETH, XRP, BNB, SOL, DOGE, ADA, HYPE",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/31: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    }
+  ],
+  "tron": [
+    {
+      "headline": "Retail stablecoin boom helps send Tron active wallets to new highs",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "PayPal expands PYUSD stablecoin to Tron, Avalanche and 6 other chains",
+      "sentiment": "negative"
+    },
+    {
+      "headline": "DATs become corporate crypto’s standard while Stablecoins take over payments in 2025.",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Judge denies Justin Sun’s bid to block Bloomberg over crypto holdings",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Top 10 fastest-growing blockchains of the year, ranked by active users",
+      "sentiment": "positive"
+    }
+  ],
+  "toncoin": [],
+  "avalanche": [
+    {
+      "headline": "Avalanche avoids crypto market drop with a 10% AVAX price pump: Here’s why",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Avalanche attracts governments and funds in Q3, but token lags 86% below peak",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 9/26: BTC, ETH, XRP, BNB, SOL, DOGE, ADA, HYPE, LINK, AVAX",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/1: BTC, ETH, XRP, BNB, SOL, DOGE, ADA, HYPE, LINK, AVAX",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Avalanche rises as treasury firm eyes $1B buy after SPAC deal",
+      "sentiment": "negative"
+    }
+  ],
+  "shiba-inu": [
+    {
+      "headline": "How token burns affect price, and when they don’t",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Arthur Hayes shifts focus to longevity after Trump pardon, invests in stem cell venture",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "K9 Finance offers $23K bounty after $2.4M Shibarium exploit",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitcoin is crushing top memecoins in 2025: Can DOGE, TRUMP rebound in Q4?",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "US President’s planned dinner for TRUMP memecoin holders triggers 52% price surge — Will it last?",
+      "sentiment": "neutral"
+    }
+  ],
+  "polkadot": [
+    {
+      "headline": "Solana DATs, TradFi adoption convince traders that $300 SOL is possible",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Polkadot weighs native DOT-backed algorithmic stablecoin",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Crypto Biz: Bitcoin miners face tariff hit, blockchain courts Wall Street",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "AI Polkadot parachain Phala votes to fully switch to Ethereum L2",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Polkadot DAO approves 2.1B token cap on DOT supply in tokenomics shift",
+      "sentiment": "neutral"
+    }
+  ],
+  "wrapped-bitcoin": [],
+  "bitcoin-cash": [
+    {
+      "headline": "Price predictions 11/5: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/29: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitcoin’s Independence Day: 8 years after the Block Size Wars",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Jimmy Song slams Bitcoin Core devs for ‘fiat’ mentality on OP_Return",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/31: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    }
+  ],
+  "litecoin": [
+    {
+      "headline": "Litecoin feuds with influencer, trades barbs over price... and hairline",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitcoin slumps, but LTC, CRO, ENA and MNT remain strong on the charts",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Cryptojacker gets 1 year prison after admitting to $3.5M fraud",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitwise Solana Staking ETF notches $55M trading volume on debut",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "SEC silent on Canary Litecoin ETF amid US government shutdown",
+      "sentiment": "neutral"
+    }
+  ],
+  "dai": [
+    {
+      "headline": "Aave, Sky float partnership to bridge DeFi, TradFi",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethereum whale liquidated for $106M on Sky amid crypto bloodbath",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethena’s USDe beats DAI to become 3rd-largest stablecoin",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Scammer returns $9.3M in DAI to victim 10 months after phishing them",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Unizen hacker transfers $2.1M stolen funds to Tornado Cash",
+      "sentiment": "neutral"
+    }
+  ],
+  "chainlink": [
+    {
+      "headline": "Price predictions 11/5: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Brazil, Hong Kong test cross-border blockchain trade system via Chainlink",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 11/7: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, ZEC",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "FTSE Russell partners with Chainlink to publish stock indexes onchain",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/31: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, BCH",
+      "sentiment": "neutral"
+    }
+  ],
+  "uniswap": [
+    {
+      "headline": "Babylon claims breakthrough in using native Bitcoin collateral in DeFi: Finance Redefined",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "CFTC adds crypto leaders to digital asset group, JPMorgan exec tapped for co-chair",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Solana traders’ favorite metric flashes, but is $300 SOL by December possible?",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "DeFi players launch alliance to champion Ethereum to policymakers",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Uniswap adds Solana support on web app in $140B opportunity",
+      "sentiment": "neutral"
+    }
+  ],
+  "polygon": [
+    {
+      "headline": "From South Park to Wall Street: Are prediction markets going mainstream?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Polygon boss says he’s been ‘questioning his loyalty’ toward Ethereum",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Nigerian fintech plans African stablecoin payment system with Polygon: Report",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Google Finance adds prediction markets data in new AI-powered update",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Self-custody meets KYC: Tangem launches Visa payments with Paera",
+      "sentiment": "neutral"
+    }
+  ],
+  "internet-computer": [
+    {
+      "headline": "Bitfinity Network launches Bitcoin L2 with $12M backing",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitcoin price move above $100K could pull SOL, SUI, ICP and ENA higher",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Amazon AWS outage knocks Coinbase mobile app offline, Robinhood disrupted",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Secure onchain UI would have prevented Bybit hack — Dfinity founder",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Internet Computer cross-chain protocol usage up 13x amid Bitcoin DeFi boom",
+      "sentiment": "neutral"
+    }
+  ],
+  "leo-token": [],
+  "stellar": [
+    {
+      "headline": "Price predictions 10/17: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, XLM",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "PayPal expands PYUSD stablecoin to Tron, Avalanche and 6 other chains",
+      "sentiment": "negative"
+    },
+    {
+      "headline": "Price predictions 10/15: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, XLM",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/22: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, XLM",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Price predictions 10/24: BTC, ETH, BNB, XRP, SOL, DOGE, ADA, HYPE, LINK, XLM",
+      "sentiment": "neutral"
+    }
+  ],
+  "okb": [],
+  "monero": [
+    {
+      "headline": "Zcash knocking at door of top 10 cryptos as market cap smashes $10.6B",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Crypto investors flee visibility for anonymity as privacy coins surge 80%",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Zcash hits 8-year high, flips Monero to become top privacy coin at $6.2B",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Monero releases ‘Flourine Fermi’ update to fight spy nodes",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "5 privacy coins that are pumping this week",
+      "sentiment": "neutral"
+    }
+  ],
+  "ethereum-classic": [
+    {
+      "headline": "Ethereum at 10: The top corporate ETH holders as Wall Street eyes crypto",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Ethereum L2 Starknet suffers 2nd mainnet outage in 2 months",
+      "sentiment": "negative"
+    },
+    {
+      "headline": "What happens if Ether reaches $100,000?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethereum turns 10: Here’s how its booms and busts shaped history",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Top five Ethereum block explorers for tracking transactions in 2025",
+      "sentiment": "positive"
+    }
+  ],
+  "filecoin": [
+    {
+      "headline": "Solana DATs, TradFi adoption convince traders that $300 SOL is possible",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "‘House is fine, but door is jammed’: AWS outage shows crypto’s weak spot",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Filecoin, Lockheed Martin send data in space using decentralized data protocol",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Crypto in a time of crisis: Can decentralized fintech hold the line?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Crypto legislation in the US is at a ‘critical’ juncture, says industry exec",
+      "sentiment": "neutral"
+    }
+  ],
+  "cosmos": [
+    {
+      "headline": "Backwards-compatible quantum fix found, but not for Bitcoin and Ethereum",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "RWA-friendly L1 blockchain adds native EVM and CosmWasm with protocol-level compliance",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Why did some altcoins on Binance crash to zero?",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Bitcoin price inches closer to new all-time high as ETH, DOGE, PEPE and ATOM rally",
+      "sentiment": "positive"
+    },
+    {
+      "headline": "Oregon AG lawsuit against Coinbase calls XRP unregistered security",
+      "sentiment": "neutral"
+    }
+  ],
+  "maker": [
+    {
+      "headline": "Sky doubles down on token overhaul: Making MKR unusable, launching subDAOs",
+      "sentiment": "negative"
+    },
+    {
+      "headline": "Sky faces scrutiny over potential $756M exploit flaw",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethereum whale liquidated for $106M on Sky amid crypto bloodbath",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Whale voters squash plan to rebrand DeFi protocol Sky back to Maker",
+      "sentiment": "neutral"
+    },
+    {
+      "headline": "Ethereum Foundation not behind $56M Sky deposit, developer says",
+      "sentiment": "positive"
+    }
+  ],
+  "mantle": []
+}
